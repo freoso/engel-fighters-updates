@@ -1,12 +1,12 @@
 {
-    "versionCode":  1104,
-    "versionName":  "0.11.7.31",
-    "setupUrl":  "https://github.com/freoso/engel-fighters-updates/releases/download/pc-v0.11.7.31-1104/ENGEL_FIGHTERS_SETUP_0.11.7.31_1104.exe",
-    "sha256":  "8e605d9c09fe1ac7442f85606be3bde7ee2168887366252cb77bd48e86899a42",
-    "force":  false,
+    "versionCode":  1122,
+    "versionName":  "0.11.8.2",
+    "setupUrl":  "https://github.com/freoso/engel-fighters-updates/releases/download/pc-v0.11.8.2-1122/ENGEL_FIGHTERS_SETUP_0.11.8.2_1122.exe",
+    "sha256":  "3ae9041d6e67cb691d61613647bc57ee3a4a21fd2c0b7896dfea2928a24f2517",
+    "force":  true,
     "changelog":  [
-                      "ENGEL FIGHTERS 0.11.7.31",
-                      "- Android: la duracion de los toques se mide con tiempo real, independiente de los fotogramas.",
-                      "- Android: se habilita el boton tactil Volver del menu principal."
+                      "Mura, Ryuka y Beko en 3D con sus materiales y poderes.",
+                      "Calle y cocina en 3D.",
+                      "Desde ahora las actualizaciones bajan solo lo que cambio."
                   ]
 }
