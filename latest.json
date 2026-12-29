@@ -1,11 +1,15 @@
 {
-    "versionCode":  1110,
-    "versionName":  "0.11.7.31",
-    "apkUrl":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.7.31/EngelFighters-0.11.7.31.apk",
-    "sha256":  "40e034cfae2f2f53dc3280223939b66caecbfec63f1aa1b74ff69b54f55306e3",
+    "versionCode":  1123,
+    "versionName":  "0.11.8.2",
+    "apkUrl":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.2/EngelFighters-0.11.8.2.apk",
+    "sha256":  "f71c1f58a982d23734a904cac46819f7cad4796b5183c2a404fbf3550cbc5af8",
     "force":  false,
     "changelog":  [
-                      "ENGEL FIGHTERS 0.11.7.31",
-                      "- Nueva version del juego."
-                  ]
+                      "Mura, Ryuka y Beko en 3D con sus materiales y poderes.",
+                      "Calle y cocina en 3D.",
+                      "Desde ahora las actualizaciones bajan solo lo que cambio."
+                  ],
+    "patches":  [
+
+                ]
 }
