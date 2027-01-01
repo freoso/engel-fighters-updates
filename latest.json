@@ -1,47 +1,46 @@
 {
-    "versionCode":  1127,
-    "versionName":  "0.11.8.5",
-    "apkUrl":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.5/EngelFighters-puente.apk",
-    "sha256":  "38d5dbdae21d8b508f1c16324080a6a72c3bd8be44ac27e8a014246aa081c4bd",
+    "versionCode":  1128,
+    "versionName":  "0.11.8.6",
+    "apkUrl":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.6/EngelFighters-puente.apk",
+    "sha256":  "7ef4ca5adb1ecbaaf5908c03be1edd73163ae62802b6d9e5f5580452180f3f9d",
     "force":  false,
     "changelog":  [
-                      "Ryuka: la mano y los brazos ya no saltan cuando mira para el otro lado.",
-                      "Mura, Ryuka y Beko ahora se mueven en la seleccion de personaje."
+                      "Kairo ahora es 3D, con sus poderes de acido nuevos."
                   ],
     "patches":  [
                     {
                         "fromPackage":  "com.engel.fighters",
+                        "fromCode":  1127,
+                        "fromSha256":  "723adea3847c5c807dc358e6fc3e9babcef1903b77b6aa76552c105878d479a1",
+                        "url":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.6/EngelFighters-1128-desde-1127.efp",
+                        "sha256":  "4709246273c277aac071055938e5d3edf4b982a35fad6ee6deeb85d5202d17b7",
+                        "size":  22197036
+                    },
+                    {
+                        "fromPackage":  "com.engel.fighters",
                         "fromCode":  1126,
                         "fromSha256":  "5f5cf98d0dbebbd80aca1c4c28d02668bbfcda834f6eb398704e14263f332857",
-                        "url":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.5/EngelFighters-1127-desde-1126.efp",
-                        "sha256":  "91fa5e05db48aa846cebcee2261e7c625a49dec26b273bf5fa46519b18bff0ff",
-                        "size":  10278066
+                        "url":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.6/EngelFighters-1128-desde-1126.efp",
+                        "sha256":  "f160119f14f76c3966c72496d948a4d46b42e627b8430aa6d82d744f22ff470e",
+                        "size":  31864005
                     },
                     {
                         "fromPackage":  "com.engel.fighters",
                         "fromCode":  1125,
                         "fromSha256":  "2e333c6bc27d1d14db08e64840cd571b99ae1b8518748b766aa2bcfb78f2f87a",
-                        "url":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.5/EngelFighters-1127-desde-1125.efp",
-                        "sha256":  "d7857133ff5963c6b97707d8bc281d76bc205a934bd659e9f47862576d7b2cd3",
-                        "size":  10599000
-                    },
-                    {
-                        "fromPackage":  "com.engel.fighters",
-                        "fromCode":  1123,
-                        "fromSha256":  "f71c1f58a982d23734a904cac46819f7cad4796b5183c2a404fbf3550cbc5af8",
-                        "url":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.5/EngelFighters-1127-desde-1123.efp",
-                        "sha256":  "24c371247689ba1b517d368eaff33fde63c6419f70c9c05402a617f47f974136",
-                        "size":  10656652
+                        "url":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.6/EngelFighters-1128-desde-1125.efp",
+                        "sha256":  "3d3ad66cab19d00b5e7f5cb5a56212b93f98fb189cd822f0dd8254773d9c5b0d",
+                        "size":  32185000
                     },
                     {
                         "fromPackage":  "com.engel.fighters.prueba3d",
                         "fromCode":  1121,
                         "fromSha256":  "63d9d22387693ae170817973ae1bb6fbfc583ed9d4f02e82921389719bb08683",
-                        "url":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.5/EngelFighters-1127-desde-com.engel.fighters.prueba3d-1121.efp",
-                        "sha256":  "e6c49d8eb37d0b985cd56d73104b2d40461eb2f31654cea9eaef70f5275a5ff5",
-                        "size":  11506181
+                        "url":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.6/EngelFighters-1128-desde-com.engel.fighters.prueba3d-1121.efp",
+                        "sha256":  "b0616203d52a74b85e3d93d4f35e158213fd387267c0d2cf24d87011e74c722c",
+                        "size":  32244096
                     }
                 ],
-    "fullUrl":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.5/EngelFighters-0.11.8.5.apk",
-    "fullSha256":  "723adea3847c5c807dc358e6fc3e9babcef1903b77b6aa76552c105878d479a1"
+    "fullUrl":  "https://github.com/freoso/engel-fighters-updates/releases/download/v0.11.8.6/EngelFighters-0.11.8.6.apk",
+    "fullSha256":  "d135014185f76d47e7bd1dc8b9e0a86d61f674904eae891573e660261032250a"
 }
